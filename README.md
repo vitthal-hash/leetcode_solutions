@@ -122,6 +122,7 @@ repository of my leetcode solutions
 | [0143-reorder-list](https://github.com/vitthal-hash/leetcode_solutions/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/vitthal-hash/leetcode_solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vitthal-hash/leetcode_solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0225-implement-stack-using-queues](https://github.com/vitthal-hash/leetcode_solutions/tree/master/0225-implement-stack-using-queues) |
 ## Binary Search
 |  |
 | ------- |
@@ -167,4 +168,12 @@ repository of my leetcode solutions
 | [0104-maximum-depth-of-binary-tree](https://github.com/vitthal-hash/leetcode_solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/vitthal-hash/leetcode_solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/vitthal-hash/leetcode_solutions/tree/master/0404-sum-of-left-leaves) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/vitthal-hash/leetcode_solutions/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/vitthal-hash/leetcode_solutions/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
